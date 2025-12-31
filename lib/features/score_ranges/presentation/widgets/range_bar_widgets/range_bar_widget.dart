@@ -177,8 +177,8 @@ class RangeBarWidget extends StatelessWidget {
 
   Widget _buildLegend() {
     return Wrap(
-      spacing: 10,
-      runSpacing: 8,
+      spacing: 12,
+      runSpacing: 10,
       children: ranges.map((range) {
         return Flexible(
           child: Row(
